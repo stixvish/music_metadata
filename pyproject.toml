@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "vishesh", email = "64042847+stixvish@users.noreply.github.com" }
 ]
-requires-python = ">=3.15"
+requires-python = "==3.14.*"
 dependencies = []
 
 [project.scripts]
