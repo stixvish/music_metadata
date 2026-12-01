@@ -16,6 +16,9 @@ wheels/
 htmlcov/
 coverage.xml
 
+# rumdl
+.rumdl_cache/
+
 # Virtual environments
 .venv
 
