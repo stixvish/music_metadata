@@ -5,9 +5,11 @@
     "editor.codeActionsOnSave": {
       "source.fixAll": "explicit",
       "source.organizeImports": "explicit"
-    }
+    },
+    "editor.rulers": [88]
   },
   "python.languageServer": "None",
   "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
-  "editor.rulers": [88]
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false
 }

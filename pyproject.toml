@@ -19,6 +19,8 @@ build-backend = "uv_build"
 [dependency-groups]
 dev = [
   "pre-commit>=4.7.0,<4.8.0",
+  "pytest>=9.2.0,<9.3.0",
+  "pytest-cov>=7.1.0,<7.2.0",
   "ruff>=0.17.6,<0.17.7",
   "ty==0.0.115",
 ]
@@ -66,6 +68,15 @@ force-single-line = true
 force-sort-within-sections = true
 order-by-type = false
 
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = [
+  "D1",
+  "ARG",
+  "S101",
+  "PLR2004",
+]
+
+
 [tool.ruff.lint.pydocstyle]
 convention = "google"
 
@@ -80,3 +91,23 @@ docstring-code-format = true
 possibly-unresolved-reference = "error"
 possibly-missing-attribute = "error"
 possibly-missing-import = "error"
+
+[tool.pytest]
+minversion = "9.0"
+testpaths = ["tests"]
+addopts = ["-ra", "--import-mode=importlib"]
+strict = true
+filterwarnings = ["error"]
+
+[tool.coverage.run]
+source_pkgs = ["music_metadata"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+exclude_also = [
+    "if TYPE_CHECKING:",
+    "if __name__ == .__main__.:",
+    "raise NotImplementedError",
+]
