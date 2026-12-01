@@ -50,3 +50,15 @@ repos:
         language: system
         types_or: [python, pyi]
         pass_filenames: false
+
+      - id: tombi-format
+        name: tombi format
+        entry: uv run tombi format
+        language: system
+        types: [toml]
+
+      - id: tombi-lint
+        name: tombi lint
+        entry: uv run tombi lint
+        language: system
+        types: [toml]

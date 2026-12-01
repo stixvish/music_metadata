@@ -3,6 +3,7 @@
     "ms-python.python",
     "charliermarsh.ruff",
     "astral-sh.ty",
-    "editorconfig.editorconfig"
+    "editorconfig.editorconfig",
+    "tombi-toml.tombi"
   ]
 }
