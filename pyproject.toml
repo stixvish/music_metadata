@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "vishesh", email = "64042847+stixvish@users.noreply.github.com" }
+  { name = "vishesh", email = "64042847+stixvish@users.noreply.github.com" }
 ]
 requires-python = "==3.14.*"
 dependencies = []
@@ -18,8 +18,8 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
-    "ruff>=0.17.6,<0.17.7",
-    "ty==0.0.115",
+  "ruff>=0.17.6,<0.17.7",
+  "ty==0.0.115",
 ]
 
 [tool.ruff]
@@ -28,36 +28,36 @@ indent-width = 4
 
 [tool.ruff.lint]
 select = [
-    "B",
-    "D",
-    "E",
-    "F",
-    "I",
-    "N",
-    "S",
-    "W",
-    "C4",
-    "PT",
-    "PL",
-    "UP",
-    "ANN",
-    "ARG",
-    "PGH",
-    "PIE",
-    "PTH",
-    "RET",
-    "RUF",
-    "SIM",
-    "T20",
+  "B",
+  "D",
+  "E",
+  "F",
+  "I",
+  "N",
+  "S",
+  "W",
+  "C4",
+  "PT",
+  "PL",
+  "UP",
+  "ANN",
+  "ARG",
+  "PGH",
+  "PIE",
+  "PTH",
+  "RET",
+  "RUF",
+  "SIM",
+  "T20",
 ]
 ignore = [
-    "D206",
-    "D300",
-    "D403",
-    "D415",
-    "E501",
-    "W191",
-    "PLR0913",
+  "D206",
+  "D300",
+  "D403",
+  "D415",
+  "E501",
+  "W191",
+  "PLR0913",
 ]
 
 [tool.ruff.lint.isort]
