@@ -56,9 +56,24 @@ repos:
         entry: uv run tombi format
         language: system
         types: [toml]
+        exclude: ^uv\.lock$
 
       - id: tombi-lint
         name: tombi lint
         entry: uv run tombi lint
         language: system
         types: [toml]
+        exclude: ^uv\.lock$
+
+      - id: actionlint
+        name: actionlint
+        entry: uv run actionlint
+        language: system
+        files: ^\.github/workflows/
+
+      - id: zizmor
+        name: zizmor
+        entry: uv run zizmor --offline .
+        language: system
+        files: ^\.github/
+        pass_filenames: false
