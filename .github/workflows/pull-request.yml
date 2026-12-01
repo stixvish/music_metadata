@@ -8,7 +8,7 @@ permissions: {}
 
 jobs:
   title:
-    name: Title
+    name: title
     runs-on: ubuntu-latest
     permissions:
       pull-requests: read

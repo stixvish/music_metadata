@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   lint:
-    name: Lint
+    name: lint
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -28,7 +28,7 @@ jobs:
         with:
           enable-cache: true
 
-      - name: Install dependencies
+      - name: install dependencies
         run: uv sync --locked
 
       - name: Run pre-commit hooks
@@ -40,7 +40,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
   test:
-    name: Test
+    name: test
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -53,8 +53,8 @@ jobs:
         with:
           enable-cache: true
 
-      - name: Install dependencies
+      - name: install dependencies
         run: uv sync --locked
 
-      - name: Run tests
+      - name: run tests
         run: uv run pytest --cov --cov-report=term-missing
